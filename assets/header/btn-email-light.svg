@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="38" viewBox="0 0 112 38" role="img"
+    aria-label="E-mail">
+    <title>E-mail</title>
+    <style>.sans{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif}</style>
+    <rect x="0.5" y="0.5" width="111" height="37" rx="19" fill="#f1f7ff" stroke="#d0d7de" />
+    <rect x="16" y="13" width="17" height="12" rx="2" fill="none" stroke="#0969da"
+        stroke-width="1.6" />
+    <path d="M17 14.5L24.5 20L32 14.5" fill="none" stroke="#0969da" stroke-width="1.6"
+        stroke-linejoin="round" />
+    <text x="42" y="24" class="sans" font-size="14" font-weight="600" fill="#1f2328">E-mail</text>
+</svg>

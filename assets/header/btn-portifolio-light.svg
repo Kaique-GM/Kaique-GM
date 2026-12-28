@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="38" viewBox="0 0 124 38" role="img"
+    aria-label="Portfólio">
+    <title>Portfólio</title>
+    <style>.sans{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif}</style>
+    <rect x="0.5" y="0.5" width="123" height="37" rx="19" fill="#f1f7ff" stroke="#d0d7de" />
+    <g fill="none" stroke="#0969da" stroke-width="1.5">
+        <circle cx="24" cy="19" r="8" />
+        <ellipse cx="24" cy="19" rx="3.5" ry="8" />
+        <path d="M16 19H32" />
+    </g>
+    <text x="42" y="24" class="sans" font-size="14" font-weight="600" fill="#1f2328">Portfólio</text>
+</svg>

@@ -1,77 +1,62 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1F51FF&height=120&section=header&text=&fontColor=ffffff&fontSize=35&animation=fadeIn&fontAlignY=35"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header/header-dark.svg">
+  <img alt="Kaique — Desenvolvedor" src="./assets/header/header-light.svg" width="100%">
+</picture>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabriel-correia-reis">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-linkedin-dark.svg">
+      <img alt="LinkedIn" src="./assets/header/btn-linkedin-light.svg">
+    </picture>
+  </a>&nbsp;
+
+  <a href="mailto:kaiquegmoficial@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-email-dark.svg">
+      <img alt="E-mail: kaiquegmoficial@gmail.com" src="./assets/header/btn-email-light.svg">
+    </picture>
+  </a>&nbsp;
   
-#  🌟 Seja bem-vindo(a)!<img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px"> Eu sou o Kaique 💻🚀
+  <a href="https://kaique-gm.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-portifolio-dark.svg">
+        <img alt="Repositórios" src="./assets/header/btn-portifolio-light.svg">
+    </picture>
+  </a>
+</p>
 
-<img align="right" alt="PC GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/PC.gif"  height="190" width="190" />
-<img align="left" alt="GIF" src="/Images/pixel.gif" width="120" />
+
+<br>
+
+###  Olá! Eu sou o Kaique. <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px"> 
+
+<img align="right" alt="PC GIF" src="./assets/general/PC.gif"  height="190" width="190" />
+<img align="left" alt="GIF" src="./assets/general/pixel.gif" width="120" />
 
 <br><br>
 🎓 **Graduado em Análise e Desenvolvimento de Sistemas pela Facens** <br>
-<img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/powerup.gif" width="20px" /> **Apaixonado por tecnologia e em constante evolução** <br>
+<img alt="GIF" src="./assets/general/powerup.gif" width="20px" /> **Apaixonado por tecnologia e em constante evolução** <br>
 🧠 **Desafios são oportunidades para crescer!** <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Kaique-GM)
-[![E-mail](https://img.shields.io/badge/Gmail-2E2E2E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaiquegmoficial@gmail.com)
 <br>
-[![Portfólio](https://img.shields.io/badge/Portfólio-0A1F44?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kaique-gm.github.io/)
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline/timeline-dark.svg">
+  <img alt="Trajetória" src="./assets/timeline/timeline-light.svg" width="100%">
+</picture>
 
-<div align="center">  
-  <img
-    height="165"
-    src="https://github-readme-stats-fast.vercel.app/api?username=Kaique-GM&show_icons=true&theme=default&bg_color=0d1117&title_color=0099ff&text_color=c9d1d9&icon_color=0099ff&hide_border=false"
-    alt="GitHub Stats"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats-fast.vercel.app/api/streak?username=Kaique-GM&theme=default&bg_color=0d1117&title_color=0099ff&text_color=c9d1d9&icon_color=0099ff&hide_border=false"
-    alt="GitHub Streak"
-  />
-</div>
+<br>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack/stack-dark.svg">
+  <img alt="Stack" src="./assets/stack/stack-light.svg" width="100%">
+</picture>
 
-<div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Kaique-GM&layout=compact&theme=default&bg_color=0d1117&title_color=0099ff&text_color=c9d1d9&icon_color=0099ff&&hide_border=false&langs_count=10"
-    alt="Top Languages"
-  />
-</div>
+<br>
 
 
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-
-![Java](https://img.shields.io/badge/Java-F80000?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring-4CAF50?style=for-the-badge&logo=spring&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![HTML](https://img.shields.io/badge/HTML-FF5722?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS](https://img.shields.io/badge/CSS-black?style=for-the-badge&logo=css3&logoColor=1572B6)
-![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-FFEB3B?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-C3002F?style=for-the-badge&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-00ED64?style=for-the-badge&logo=mongodb&logoColor=white)
-
-<!-- Contador de Visitantes 
-<div align="center">
-  <br><p align="center"><b>Quantidade de visitantes</b></p>  
-  <p align="center"><img align="center" src="https://profile-counter.glitch.me/{Kaique-GM}/count.svg" /></p> 
-  <br>
-</div>-->
-
-
-</div>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1F51FF&height=120&section=footer&text=&fontColor=ffffff&fontSize=30&animation=fadeIn&fontAlignY=40"/>
-
-
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer/footer-dark.svg">
+  <img alt="Feito com café, código e dedicação em Sorocaba, SP" src="./assets//footer/footer-light.svg" width="100%">
+</picture>

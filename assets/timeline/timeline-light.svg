@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236" role="img"
+  aria-label="Trajetória acadêmica e profissional">
+  <title>Trajetória: FACENS, Make Web, Miró Soluções e, no futuro, Dev Sênior</title>
+  <style>
+  .sans{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .in{opacity:0;animation:fadeUp .7s ease-out forwards}
+  
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .prog{stroke-dasharray:405;stroke-dashoffset:405;animation:draw 2.2s .3s ease-out forwards}
+  @keyframes ring{0%{r:7;opacity:.8}100%{r:20;opacity:0}}
+  .ring{animation:ring 1.8s ease-out infinite}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="235" rx="16" fill="#ffffff" stroke="#d0d7de" />
+  <text x="40" y="44" class="mono" font-size="13" fill="#0969da">// <tspan fill="#1f2328"
+      font-weight="600">trajetória
+    </tspan></text>
+  <line x1="116" y1="104" x2="724" y2="104" stroke="#d8dee4" stroke-width="2" stroke-dasharray="2 5" />
+  <line class="prog" x1="116" y1="104" x2="521" y2="104" stroke="#0969da" stroke-width="2.5"
+    stroke-linecap="round" />
+  <g class="in" style="animation-delay:0.30s">
+    <text x="116" y="80" text-anchor="middle" class="mono" font-size="12" fill="#0969da">ago/2023 –
+      dez/2025</text>
+    <circle cx="116" cy="104" r="7" fill="#0969da" />
+    <text x="116" y="140" text-anchor="middle" class="sans" font-size="15" font-weight="600"
+      fill="#1f2328">FACENS
+    </text>
+    <text x="116" y="162" text-anchor="middle" class="sans" font-size="12.5" fill="#59636e">Tecnólogo
+      em Análise e</text>
+    <text x="116" y="180" text-anchor="middle" class="sans" font-size="12.5" fill="#59636e">Desenvolvimento
+      de Sistemas</text>
+  </g>
+  <g class="in" style="animation-delay:0.90s">
+    <text x="318" y="80" text-anchor="middle" class="mono" font-size="12" fill="#0969da">jun/2025 –
+      nov/2026</text>
+    <circle cx="318" cy="104" r="7" fill="#0969da" />
+    <text x="318" y="140" text-anchor="middle" class="sans" font-size="15" font-weight="600"
+      fill="#1f2328">Make Web
+    </text>
+    <text x="318" y="162" text-anchor="middle" class="sans" font-size="12.5" fill="#59636e">Desenvolvedor Full Stack</text>
+    <text x="318" y="180" text-anchor="middle" class="sans" font-size="12.5" fill="#59636e">Web, APIs e integrações</text>
+  </g>
+  <g class="in" style="animation-delay:1.50s">
+    <text x="521" y="80" text-anchor="middle" class="mono" font-size="12" fill="#0969da">nov/2026 →
+      hoje</text>
+    <circle cx="521" cy="104" r="7" fill="#0969da" />
+    <circle class="ring" cx="521" cy="104" r="7" fill="none" stroke="#0969da" stroke-width="2" />
+    <text x="521" y="140" text-anchor="middle" class="sans" font-size="15" font-weight="600"
+      fill="#1f2328">Miró Soluções
+    </text>
+    <text x="521" y="162" text-anchor="middle" class="sans" font-size="12.5" fill="#59636e">Desenvolvedor
+      Júnior</text>
+    <text x="521" y="180" text-anchor="middle" class="sans" font-size="12.5" fill="#59636e">ERP e sistemas</text>
+  </g>
+  <g class="in" style="animation-delay:2.10s">
+    <text x="724" y="80" text-anchor="middle" class="mono" font-size="12" fill="#59636e">futuro</text>
+    <circle cx="724" cy="104" r="6.5" fill="#ffffff" stroke="#59636e" stroke-width="2"
+      stroke-dasharray="3 3" />
+    <text x="724" y="140" text-anchor="middle" class="sans" font-size="15" font-weight="600"
+      fill="#1f2328">Dev Pleno
+    </text>
+    <text x="724" y="162" text-anchor="middle" class="sans" font-size="12.5" fill="#59636e">Próximo Nível</text>
+    <text x="724" y="180" text-anchor="middle" class="sans" font-size="12.5" fill="#59636e">Evolução Profissional</text>
+  </g>
+</svg>
