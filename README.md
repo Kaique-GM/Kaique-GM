@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/kaique-gm/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-linkedin-dark.svg"><img alt="LinkedIn" src="./assets//header/btn-linkedin-light.svg"></picture></a>&nbsp;
   <a href="mailto:kaiquegmoficial@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-email-dark.svg"><img alt="E-mail: kaiquegmoficial@gmail.com" src="./assets/header/btn-email-light.svg"></picture></a>&nbsp;
-  <a href="https://github.com/gabcorreiadev?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-portifolio-dark.svg"><img alt="Repositórios" src="./assets/header/btn-portifolio-light.svg"></picture></a>
+  <a href="https://kaique-gm.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-portifolio-dark.svg"><img alt="Repositórios" src="./assets/header/btn-portifolio-light.svg"></picture></a>
 </p>
 
 
