@@ -9,14 +9,14 @@
       <source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-linkedin-dark.svg">
       <img alt="LinkedIn" src="./assets/header/btn-linkedin-light.svg">
     </picture>
-  </a>&nbsp;
+  </a>
 
   <a href="mailto:kaiquegmoficial@gmail.com" style="text-decoration: none;">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-email-dark.svg">
       <img alt="E-mail: kaiquegmoficial@gmail.com" src="./assets/header/btn-email-light.svg">
     </picture>
-  </a>&nbsp;
+  </a>
   
   <a href="https://kaique-gm.github.io/" style="text-decoration: none;">
     <picture>
@@ -29,9 +29,10 @@
 
 <br>
 
-<div align="center">
+<img align="right" alt="PC GIF" src="./assets/general/PC.gif" height="190" width="190" />
+<img align="left" alt="GIF" src="./assets/general/pixel.gif" width="120" />
 
-<img alt="PC GIF" src="./assets/general/PC.gif" height="190" width="190" />
+<div align="center">
 
 ### Olá! Eu sou o Kaique. <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px">
 
@@ -40,11 +41,6 @@
 <img alt="GIF" src="./assets/general/powerup.gif" width="20px" /> **Apaixonado por tecnologia e em constante evolução**
 
 🧠 **Desafios são oportunidades para crescer!**
-
-<br>
-
-
-<img alt="GIF" src="./assets/general/pixel.gif" width="120" />
 
 </div>
 
