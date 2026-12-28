@@ -4,21 +4,21 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gabriel-correia-reis">
+  <a href="https://www.linkedin.com/in/gabriel-correia-reis" style="text-decoration: none;">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-linkedin-dark.svg">
       <img alt="LinkedIn" src="./assets/header/btn-linkedin-light.svg">
     </picture>
   </a>&nbsp;
 
-  <a href="mailto:kaiquegmoficial@gmail.com">
+  <a href="mailto:kaiquegmoficial@gmail.com" style="text-decoration: none;">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-email-dark.svg">
       <img alt="E-mail: kaiquegmoficial@gmail.com" src="./assets/header/btn-email-light.svg">
     </picture>
   </a>&nbsp;
   
-  <a href="https://kaique-gm.github.io/">
+  <a href="https://kaique-gm.github.io/" style="text-decoration: none;">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/header/btn-portifolio-dark.svg">
         <img alt="Repositórios" src="./assets/header/btn-portifolio-light.svg">
@@ -29,15 +29,24 @@
 
 <br>
 
-###  Olá! Eu sou o Kaique. <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px"> 
+<div align="center">
 
-<img align="right" alt="PC GIF" src="./assets/general/PC.gif"  height="190" width="190" />
-<img align="left" alt="GIF" src="./assets/general/pixel.gif" width="120" />
+<img alt="PC GIF" src="./assets/general/PC.gif" height="190" width="190" />
 
-<br><br>
-🎓 **Graduado em Análise e Desenvolvimento de Sistemas pela Facens** <br>
-<img alt="GIF" src="./assets/general/powerup.gif" width="20px" /> **Apaixonado por tecnologia e em constante evolução** <br>
-🧠 **Desafios são oportunidades para crescer!** <br>
+### Olá! Eu sou o Kaique. <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="28px">
+
+🎓 **Graduado em Análise e Desenvolvimento de Sistemas pela FACENS**
+
+<img alt="GIF" src="./assets/general/powerup.gif" width="20px" /> **Apaixonado por tecnologia e em constante evolução**
+
+🧠 **Desafios são oportunidades para crescer!**
+
+<br>
+
+
+<img alt="GIF" src="./assets/general/pixel.gif" width="120" />
+
+</div>
 
 <br>
 
